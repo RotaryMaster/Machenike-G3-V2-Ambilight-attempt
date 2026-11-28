@@ -3174,3 +3174,8 @@ APK z1/b.java parses 0x1F input payload records: ordinary buttons two bytes [sta
 ## A08.3 — installed, functional validation pending
 
 User log confirms direct patch of installed v011b service.py and v012a32 qt_app.py, AppID-first profile lookup with legacy name fallback, GUI library selection by steam:<appid>. Existing inventory and monitor self-tests passed. Initial installer incorrectly matched its own Python arguments and terminated before writes; A08.3-FIX narrowed process matching to the Python script argument, reused verified backup and patches, and completed. Service active/running PID 110594, GUI PID 110629. Rollback pointer ~/.local/state/machenike-control/rollback-a08.3 points to backups/A08.3-IlmXrsf7. No new services, timers or parallel installations. User explicitly requires direct updates using rollback, not isolated installations. Functional save/load/game start/exit still pending; profile editor currently exposes internal steam: ID. Do not mark A08.3 functionally validated yet.
+
+
+## A08.3 — functional validation passed
+
+User confirms all five tests: Steam AppIDs shown, suggestion loaded, profile saved, automatic application on game launch, lighting restored on exit. Known presentation issue confirmed: profile appears as steam:391220 rather than game name (Rise of the Tomb Raider). A08.4 should preserve stable internal keys and legacy profiles, show friendly labels, and avoid backend changes or new persistent workers. Direct installation with rollback required. Steam Runtime installation issue separately resolved by selecting another filesystem; unrelated to controller software.

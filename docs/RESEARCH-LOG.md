@@ -3189,3 +3189,8 @@ User confirms all five functional tests: Rise of the Tomb Raider friendly name, 
 ## A08.5 — functional validation passed
 
 User confirms all eight tests: search name/AppID, clearing, both profile filters, count, classification on saving, suggestions/editing. A08.5 is latest validated GUI baseline. Requested A08.6: clicking a suggested color for an unconfigured game immediately creates and saves its AppID profile; running games without a profile automatically receive a representative color. Preserve explicit profiles, existing policy and BLE recovery. Prefer local thematic palette or cached/local cover color, computed on demand, no continuous capture or additional services. Direct updates with rollback required. A08.6 not yet implemented.
+
+
+## A08.6 / A08.6.1 — installed, manual validation deferred
+
+A08.6.1 user log confirms A08.6 backend and GUI markers present, profile visual syntax and isolated method tests passed, direct GUI patch installed, GUI PID 132493, backend preserved. Backup ~/.local/state/machenike-control/backups/A08.6.1-qWP64lcP; pointer rollback-a08.6.1. Profile list includes saved color swatch, HEX, brightness and effect, with preserved parameter indicators. No new services, timers or installations. A08.6 automatic profile and one-click save behavior and A08.6.1 visual integration remain pending manual validation by explicit user preference. A08.5 remains last functionally validated baseline. Next A08.7 non-Steam games: inspect existing detector and launcher inventory before extending, reuse existing loop and rollback; avoid broad process polling additions.

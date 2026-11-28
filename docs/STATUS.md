@@ -4412,3 +4412,8 @@ User log confirms direct patch of installed v011b service.py and v012a32 qt_app.
 ## A08.3 — functional validation passed
 
 User confirms all five tests: Steam AppIDs shown, suggestion loaded, profile saved, automatic application on game launch, lighting restored on exit. Known presentation issue confirmed: profile appears as steam:391220 rather than game name (Rise of the Tomb Raider). A08.4 should preserve stable internal keys and legacy profiles, show friendly labels, and avoid backend changes or new persistent workers. Direct installation with rollback required. Steam Runtime installation issue separately resolved by selecting another filesystem; unrelated to controller software.
+
+
+## A08.4 — functional validation passed
+
+User confirms all five functional tests: Rise of the Tomb Raider friendly name, friendly name when loading, AppID association preserved when resaving, legacy profiles available, automatic lighting working. Direct Qt-only update succeeded, backend PID 110594 unchanged, no additional services/timers/installations. Rollback backup A08.4-HHvALpIM under ~/.local/state/machenike-control/backups; pointer rollback-a08.4. A08.4 is the latest functionally validated reference. Next A08.5: in-memory library search and profile presence filters, no persistent processing or backend changes.

@@ -4417,3 +4417,8 @@ User confirms all five tests: Steam AppIDs shown, suggestion loaded, profile sav
 ## A08.4 — functional validation passed
 
 User confirms all five functional tests: Rise of the Tomb Raider friendly name, friendly name when loading, AppID association preserved when resaving, legacy profiles available, automatic lighting working. Direct Qt-only update succeeded, backend PID 110594 unchanged, no additional services/timers/installations. Rollback backup A08.4-HHvALpIM under ~/.local/state/machenike-control/backups; pointer rollback-a08.4. A08.4 is the latest functionally validated reference. Next A08.5: in-memory library search and profile presence filters, no persistent processing or backend changes.
+
+
+## A08.5 — functional validation passed
+
+User confirms all eight tests: search name/AppID, clearing, both profile filters, count, classification on saving, suggestions/editing. A08.5 is latest validated GUI baseline. Requested A08.6: clicking a suggested color for an unconfigured game immediately creates and saves its AppID profile; running games without a profile automatically receive a representative color. Preserve explicit profiles, existing policy and BLE recovery. Prefer local thematic palette or cached/local cover color, computed on demand, no continuous capture or additional services. Direct updates with rollback required. A08.6 not yet implemented.

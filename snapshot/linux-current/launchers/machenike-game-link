@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec /usr/bin/python3 -B "$HOME/.local/share/machenike-control-v011b/external_identity.py" "$@"

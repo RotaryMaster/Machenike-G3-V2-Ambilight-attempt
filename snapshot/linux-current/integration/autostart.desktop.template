@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Machenike Control
+Comment=Interface do controle Machenike
+Exec="@HOME@/.local/bin/machenike-control-compact" --tray
+Icon=machenike-control
+Terminal=false
+StartupNotify=false
+X-KDE-autostart-after=panel

@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec @HOME@/.local/share/machenike-control-v012a/venv/bin/python @HOME@/.local/share/machenike-control-v012a32/qt_app.py "$@"

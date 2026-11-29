@@ -1,0 +1,12 @@
+[Unit]
+Description=Machenike Control - perfis automáticos
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -u %h/.local/share/machenike-control-v011b/service.py
+Restart=on-failure
+RestartSec=5
+CPUAccounting=yes
+MemoryAccounting=yes
+UMask=0077
+[Install]
+WantedBy=default.target

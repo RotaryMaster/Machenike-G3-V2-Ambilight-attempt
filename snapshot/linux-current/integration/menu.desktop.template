@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Machenike Control
+Comment=Configuração do Machenike G3 V2
+Exec="@HOME@/.local/bin/machenike-control-compact"
+Icon=io.github.RotaryMaster.MachenikeControl
+Terminal=false
+Categories=Settings;Utility;
+StartupWMClass=io.github.RotaryMaster.MachenikeControl

@@ -3204,3 +3204,8 @@ User terminal confirms classifier revision 2 installed with backend/GUI active, 
 ### Docked controller RGB response after prolonged inactivity — user observation (2026-12-05)
 
 User reports that launching a game after the G3 V2 has remained docked for a long period successfully causes the installed application to send lighting commands and the controller to obey them without manual intervention. This is a real user-observed RGB behavior, not a controlled transport or power-state test. Exact idle duration, BLE connection state, reconnect mechanism, charging state and whether the input subsystem is awake remain unverified. Preserve this behavior during consolidation and future contextual RGB changes. Do not introduce keepalives or extra polling based on this observation. Full remote wake and battery implications are not established.
+
+
+## Field observation — docked controller RGB, KDE (2026-12-05)
+
+User reports that after the G3 V2 remained on its charging dock for a prolonged period, launching a game in KDE caused the controller to obey RGB commands without being removed from the dock or manually operated. This confirms physical RGB response in this observed condition, not continuous BLE connectivity, a particular wake mechanism, or a verified sleep state. Exact idle duration and game unspecified. No new wake implementation or polling justified by this observation. Preserve existing reconnect and RGB policy; distinguish persistent link from automatic reconnect using existing logs if needed. A09 contextual RGB remains inactive; this observation concerns existing game-profile automation.
